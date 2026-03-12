@@ -1,0 +1,7 @@
+{
+  "pck_name": "AngerCloneExhaustFixMod",
+  "name": "Anger Clone Exhaust Fix",
+  "author": "Pluto",
+  "description": "Fixes Havoc + Anger interaction where generated Anger incorrectly inherits ExhaustOnNextPlay.",
+  "version": "v0.1.0"
+}
